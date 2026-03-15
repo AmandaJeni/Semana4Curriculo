@@ -5,5 +5,5 @@
 - Matricula: 917343
 
 ## Print da tela da página criad
-![curriculo](curriculo1.png)
-![curriculo](curriculo2.png)
+![curriculo](img/curriculo1.png)
+![curriculo](img/curriculo2.png)
