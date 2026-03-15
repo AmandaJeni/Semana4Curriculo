@@ -1,0 +1,100 @@
+#nome{
+	position: absolute; 
+	width: 98%; /* definir a largura da div*/
+	height: 10%; /* definir a altura da div*/
+	left: 1%; /* a posição da largura da div*/
+	top: 0%; /* a posição da altura da div*/
+	background-color:; /*cor do do fundo (div que eu tô definindo)*/
+    /* border:2px solid black; ; */
+    justify-content: center;
+	display: flex;
+	align-items: center;
+	}
+
+
+#informacao{
+	position: absolute; 
+	width: 84%; /* definir a largura da div*/
+	height: 10%; /* definir a altura da div*/
+	left: 15%; /* a posição da largura da div*/
+	top: 11%; /* a posição da altura da div*/
+    /* border:2px solid black; ; */
+	}
+
+#completo{
+	position: absolute; 
+	width: 70%; /* definir a largura da div*/
+	height: 140%; /* definir a altura da div*/
+	left: 1%; /* a posição da largura da div*/
+	top: 22%; /* a posição da altura da div*/
+	background-color:; /*cor do do fundo (div que eu tô definindo)*/
+    /* border:2px solid black; ; */
+	}
+
+#adicional{
+	position: absolute; 
+	width: 27%; /* definir a largura da div*/
+	height: 140%; /* definir a altura da div*/
+	left: 72%; /* a posição da largura da div*/
+	top: 23%; /* a posição da altura da div*/
+	background-color:#87CEFA; 
+    
+	}
+
+#contato{
+	position: absolute;
+	width: 10%;
+	height: 90%;
+	left: 5%;
+	top:18%;
+	
+	justify-content: center;
+	display: flex;
+	align-items: center;
+}
+
+#email{
+	position: absolute;
+	width: 20%;
+	height: 90%;
+	left: 25%;
+	top:18%;
+
+	justify-content: center;
+	display: flex;
+	align-items: center;
+}
+
+
+#endereco{
+	position: absolute;
+	width: 20%;
+	height: 90%;
+	left: 55%;
+	top:18%;
+	
+	justify-content: center;
+	display: flex;
+	align-items: center;
+}
+
+#link{
+	position: absolute;
+	width: 10%;
+	height: 90%;
+	left: 85%;
+	top:18%;
+
+	justify-content: center;
+	display: flex;
+	align-items: center;	
+}
+
+#foto{
+	position: absolute; 
+	width: 10%;
+	height:20%;
+	left:1%;
+	top:1%;
+	border:2px solid black;
+}
